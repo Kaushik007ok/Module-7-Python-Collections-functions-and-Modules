@@ -1,0 +1,11 @@
+# 5. Accessing Tuples
+# Write a Python program to access alternate values between index 1 and 5 in a tuple.
+
+# Creating a tuple
+my_tuple = (10, 20, 30, 40, 50, 60, 70)
+
+# Accessing alternate values between index 1 and 5
+alternate_values = my_tuple[1:6:2]
+
+print("Original Tuple:", my_tuple)
+print("Alternate values between index 1 and 5:", alternate_values)
